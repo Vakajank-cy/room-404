@@ -4,7 +4,7 @@
 
 **"404 kambarys"** (*Room 404*) is an anime-style light novel by **Vakaris Jonas Jankauskas** — academy action and horror set in Japan. This repository is the reader app for the book.
 
-The book is available in **English** and **Lithuanian**. The app opens in English, or in Lithuanian if your device language is Lithuanian. You can switch at any time with the **LT / EN** button. *(Knygą galima skaityti ir lietuviškai.)*
+The book is available in **English**, **Lithuanian** and **Russian**. The app opens in your device language (Lithuanian, Russian, otherwise English). You can switch at any time with the **LT / EN / RU** button. *(Knygą galima skaityti ir lietuviškai.)*
 
 ## Download
 
@@ -27,7 +27,7 @@ Get the latest version from **[Releases](../../releases/latest)**:
 ## Features
 
 - The whole book, volume by volume and chapter by chapter.
-- English and Lithuanian, switch with one tap.
+- English, Lithuanian and Russian, switch with one tap.
 - Remembers where you stopped, with bookmarks and reading progress.
 - Light, dark and sepia themes; adjustable text size and line spacing.
 
